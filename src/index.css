@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+	--font-body: 'Raleway Variable', sans-serif;
+	--color-rojo: #D51025;
+	--color-azul: #3369E8;
+	--color-verde: #039924;
+	--color-amarillo: #EEB212;
+}
+
+.bg-ruleta {
+	background: conic-gradient(
+		from 0.0625turn at 50% 50%,
+		var(--color-rojo) 0%,
+		var(--color-rojo) 12.5%,
+		var(--color-azul) 12.5%,
+		var(--color-azul) 25%,
+		var(--color-verde) 25%,
+		var(--color-verde) 37.5%,
+		var(--color-amarillo) 37.5%,
+		var(--color-amarillo) 50%,
+		var(--color-rojo) 50%,
+		var(--color-rojo) 62.5%,
+		var(--color-azul) 62.5%,
+		var(--color-azul) 75%,
+		var(--color-verde) 75%,
+		var(--color-verde) 87.5%,
+		var(--color-amarillo) 87.5%,
+		var(--color-amarillo) 100%
+	);
+}
